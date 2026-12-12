@@ -1,46 +1,45 @@
-# Awesome-Cloud-Tax-Preparation
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Tax Preparation Banner" width="100%" />
+</p>
 
-## Top Cloud Tax Preparation Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Last%20Updated-December%202026-blue?style=flat-square" alt="Last Updated" />
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🧾 Awesome Cloud Tax Preparation
 
+## 🌐 Top Cloud Tax Preparation, E-File Automation & Open-Source Tax Software Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Cloud Tax Filing, Deterministic Tax Engines, E-File Automation & Self-Hosted Tax Software*  
-
+**Curated List of Cloud Tax Preparation SaaS Products & Open-Source GitHub Projects**  
+*Focused on Cloud Tax Filing, Deterministic Tax Engines, Form 1040 / ITR Generation, E-File Automation & Self-Hosted Tax Software*  
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS tax preparation platforms** and **open-source tax projects** for **Cloud Tax Preparation**. These tools calculate tax liabilities, populate official returns (IRS Form 1040, Indian ITR, state returns), validate deductions, and automate federal, state, and international tax filings across cloud and self-hosted setups.
 
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Cloud Tax Preparation**. These tools calculate liabilities, populate official returns, validate deductions, and automate federal, state, and international tax filings across cloud and self-hosted setups.
-
-
-
-**Examples** include Intuit TurboTax Online, H&R Block Online, FreeTaxUSA, TaxAct Online, TaxSlayer Online, Cash App Taxes, Column Tax, April, and 1040.com (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for local-first tax calculation, Form 1040 and ITR generation, policy microsimulation, and embedded tax APIs — ideal for privacy-minded filers, CPAs, and fintech builders creating transparent tax workflows.
-
-
+**Popular SaaS Examples:** Intuit TurboTax Online, H&R Block Online, FreeTaxUSA, TaxAct Online, TaxSlayer Online, Cash App Taxes, Column Tax, April, and 1040.com.  
+**Open-Source Emphasis:** Heavily expanded with active GitHub repositories for local-first tax calculation, Form 1040 and ITR generation, policy microsimulation, and embedded tax APIs — ideal for privacy-minded filers, CPAs, and fintech builders creating transparent tax workflows.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Table of Contents
+## 📊 Sector Overview & Market Dynamics
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+The global tax preparation software market is valued at approximately **$10.1 billion** (within a broader **$26.5B–$28.9B** tax management software market in 2025–2026), with cloud-based deployments accounting for over **60%–65%** of modern adoption. The sector exhibits a **hybrid structure**: **moderately concentrated at the top** (dominated by category leaders like Intuit TurboTax, H&R Block, and Block's Cash App Taxes in consumer filing), yet **broadly fragmented across regional, niche, and embedded fintech layers** where specialized APIs and open-source engines serve localized tax codes and developer workflows.
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -56,67 +55,45 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
+Sorted by GitHub star count (descending):
 
-
-- **[USTaxes](https://github.com/ustaxes/ustaxes)**  
-
+- **[USTaxes](https://github.com/ustaxes/ustaxes)** [![GitHub stars](https://img.shields.io/github/stars/ustaxes/ustaxes?style=social&color=white)](https://github.com/ustaxes/ustaxes/stargazers)  
   Free, open-source web and desktop tax application that prepares Federal Form 1040, W-2s, 1099s, and schedules locally without sharing personal data.
 
+- **[itr-wala](https://github.com/karanb192/itr-wala)** [![GitHub stars](https://img.shields.io/github/stars/karanb192/itr-wala?style=social&color=white)](https://github.com/karanb192/itr-wala/stargazers)  
+  Open-source Indian Income Tax Return (ITR) preparation and tax calculation tool for local, privacy-preserving filing workflows.
 
+- **[file-itr](https://github.com/shivprime94/file-itr)** [![GitHub stars](https://img.shields.io/github/stars/shivprime94/file-itr?style=social&color=white)](https://github.com/shivprime94/file-itr/stargazers)  
+  Open-source utility for simplifying and automating Indian ITR preparation and tax computation.
 
-- **[OpenFisca](https://github.com)**  
-
-  Versatile open-source rules engine allowing developers and governments to model national tax and benefit legislation as testable Python code.
-
-
-
-- **[PolicyEngine](https://github.com)**  
-
-  Open-source microsimulation engine and web app calculating federal, state, and international income taxes and benefit eligibility.
-
-
-
-- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)**  
-
+- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   Open-source Python microsimulation model for analyzing US federal individual income and payroll tax liabilities.
 
+- **[OpenFisca Core](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+  Versatile open-source rules engine allowing developers and governments to model national tax and benefit legislation as testable Python code.
 
+- **[PolicyEngine US](https://github.com/PolicyEngine/policyengine-us)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers)  
+  Open-source microsimulation engine and web app calculating US federal, state, and international income taxes and benefit eligibility.
 
-- **[OpenTaxSolver](https://github.com)**  
-
-  Cross-platform open-source suite of programs for computing US federal and state returns and auto-filling official PDF forms.
-
-
-
-- **[Filed Open Tax Engine](https://github.com/filedcom/opentax)**  
-
+- **[Filed Open Tax Engine](https://github.com/filedcom/opentax)** [![GitHub stars](https://img.shields.io/github/stars/filedcom/opentax?style=social&color=white)](https://github.com/filedcom/opentax/stargazers)  
   Single-binary, open-source US federal tax calculation engine built for developers and AI agents using official IRS publications.
 
-
-
-- **[OpenTax (India)](https://github.com/nootus/opentax)**  
-
+- **[OpenTax (India)](https://github.com/nootus/opentax)** [![GitHub stars](https://img.shields.io/github/stars/nootus/opentax?style=social&color=white)](https://github.com/nootus/opentax/stargazers)  
   Apache-licensed open-source framework and REST API for Indian income tax computation, rule validation, and ITR JSON generation.
 
-
-
-- **[Tax-Simulator (Budget Lab)](https://github.com/Budget-Lab-Yale/Tax-Simulator)**  
-
-  Open-source US federal tax microsimulation model built to evaluate individual income tax liabilities and policy changes.
-
-
-
-- **[PolicyEngine TAXSIM](https://github.com/PolicyEngine/policyengine-taxsim)**  
-
+- **[PolicyEngine TAXSIM](https://github.com/PolicyEngine/policyengine-taxsim)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-taxsim?style=social&color=white)](https://github.com/PolicyEngine/policyengine-taxsim/stargazers)  
   MIT-licensed emulator reproducing NBER TAXSIM-35 federal and state tax calculations with vectorized batch processing.
 
+- **[Tax-Brain (PSLmodels)](https://github.com/PSLmodels/Tax-Brain)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Brain?style=social&color=white)](https://github.com/PSLmodels/Tax-Brain/stargazers)  
+  Web application and API wrapper around PSLmodels Tax-Calculator for running interactive US tax policy simulations.
 
+- **[Tax-Simulator (Budget Lab)](https://github.com/Budget-Lab-Yale/Tax-Simulator)** [![GitHub stars](https://img.shields.io/github/stars/Budget-Lab-Yale/Tax-Simulator?style=social&color=white)](https://github.com/Budget-Lab-Yale/Tax-Simulator/stargazers)  
+  Open-source US federal tax microsimulation model built to evaluate individual income tax liabilities and policy changes.
 
-- **[BittyTax](https://github.com)**  
-
-  Open-source cryptocurrency tax calculator and portfolio audit tool generating capital gains reports from exchange and wallet records.
+- **[india-tax-guru](https://github.com/anivar/india-tax-guru)** [![GitHub stars](https://img.shields.io/github/stars/anivar/india-tax-guru?style=social&color=white)](https://github.com/anivar/india-tax-guru/stargazers)  
+  Open-source Indian tax calculation and guidance repository.
 
 
 
@@ -176,7 +153,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -194,7 +171,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -206,9 +183,19 @@ Star the repo if you find it useful!
 
 
 
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Tax-Preparation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Tax-Preparation&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Tax Preparation**! 🙏 If you found this curated list helpful:
+
+- ⭐ **Star** this repository to bookmark it and help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with fellow taxpayers, CPAs, and fintech builders
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
 ---
-
-
 
 **Made for taxpayers, CPAs, fintech developers, and open-source contributors.**  
 
