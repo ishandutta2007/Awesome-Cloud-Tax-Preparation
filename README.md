@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit TurboTax Online](https://intuit.com)**  
-
-  Guided cloud tax preparation software offering automated W-2/1099 imports, live CPA support, and federal/state e-filing.
-
-
-
-- **[H&R Block Online](https://hrblock.com)**  
-
-  Web-based tax filing platform combining step-by-step deduction guidance with optional in-person and virtual tax pro review.
-
-
-
-- **[FreeTaxUSA](https://freetaxusa.com)**  
-
-  Low-cost online tax preparation service supporting all major IRS schedules with free federal e-filing and flat-fee state returns.
-
-
-
-- **[TaxAct Online](https://taxact.com)**  
-
-  Cloud tax filing suite for individuals, investors, and small businesses featuring prior-year data imports and accuracy guarantees.
-
-
-
-- **[TaxSlayer Online](https://taxslayer.com)**  
-
-  Browser-based tax preparation platform tailored for self-employed filers, military members, and straightforward W-2 returns.
-
-
-
-- **[Cash App Taxes](https://cash.app)**  
-
-  Mobile-first and web tax filing service offering free federal and single-state preparation with audit defense included.
-
-
-
-- **[1040.com](https://1040.com)**  
-
-  Flat-rate online tax filing platform covering federal and multi-state returns, Schedule C, and crypto/investment reporting under one price.
-
-
-
-- **[Column Tax](https://columntax.com)**  
-
-  Embedded tax filing API and white-label module enabling personal finance and payroll apps to offer in-app tax returns.
-
-
-
-- **[April](https://getapril.com)**  
-
-  AI-assisted embedded tax engine integrating directly into fintech apps for year-round tax estimation and automated e-filing.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit TurboTax Online](https://intuit.com)** | Guided cloud tax preparation software offering automated W-2/1099 imports, live CPA support, and federal/state e-filing. | Paid tiers start at ~$69 Federal + ~$49 State (Deluxe); Free Edition is $0. | Free forever for simple Form 1040 returns only (W-2, standard deduction, EITC, CTC, student loan interest); excludes Schedule A, C, D, E, 1099-NEC, and crypto. | ~$21.45B annual revenue (FY2026); ~$74B market cap |
+| **[Cash App Taxes](https://cash.app)** | Mobile-first and web tax filing service offering free federal and single-state preparation with audit defense included. | $0 Federal + $0 State (no paid tiers). | Free forever for federal and 1 state return (includes Schedule C, D, itemized deductions); excludes multi-state/part-year state returns, foreign earned income, and live CPA support. | ~$24.2B annual revenue (FY2025, Block, Inc.); ~$47.5B market cap |
+| **[H&R Block Online](https://hrblock.com)** | Web-based tax filing platform combining step-by-step deduction guidance with optional in-person and virtual tax pro review. | Paid tiers start at ~$65 Federal + ~$49 State (Deluxe); Free Online is $0. | Free forever for simple Form 1040 returns (W-2, unemployment, EITC, CTC, student loan interest, retirement distributions) + 1 free state return; excludes Schedule A, C, D, E, and HSA. | ~$3.95B annual revenue (FY2026); ~$5.5B–$6.7B market cap |
+| **[TaxAct Online](https://taxact.com)** | Cloud tax filing suite for individuals, investors, and small businesses featuring prior-year data imports and accuracy guarantees. | Paid tiers start at ~$24.99–$49.99 Federal + ~$54.99–$64.99 State; Free Edition is $0 Federal. | Free forever for simple Form 1040 Federal returns (W-2, unemployment, 1099-R, EITC, CTC); state return is not free (~$54.99+); excludes investments, Schedule A, C, E, and HSA. | Part of Taxwell (Cinven-backed); multi-hundred-million to ~$1B+ portfolio valuation |
+| **[1040.com](https://1040.com)** | Flat-rate online tax filing platform covering federal and multi-state returns, Schedule C, and crypto/investment reporting under one price. | $34.99 flat rate (includes Federal + all State returns). | No free filing tier; free to prepare, calculate, and preview your entire return before paying $34.99 to e-file. | Part of Drake Software / Taxwell (Cinven-backed); multi-hundred-million+ portfolio |
+| **[April](https://getapril.com)** | AI-assisted embedded tax engine integrating directly into fintech apps for year-round tax estimation and automated e-filing. | B2B2C partner enterprise contracts; end-user filing is $0–$29+ depending on host fintech app. | Free forever for end-users via participating fintech partners (e.g., Chime/Robinhood integrations) for supported 1040 returns; no standalone consumer free tier. | ~$100M–$250M est. valuation ($78M raised; ~$1M–$10M est. revenue) |
+| **[TaxSlayer Online](https://taxslayer.com)** | Browser-based tax preparation platform tailored for self-employed filers, military members, and straightforward W-2 returns. | Paid tiers start at ~$44.99 Federal (Classic) + ~$47.99 per State; Simply Free is $0. | Free forever (Simply Free: $0 Federal + $0 for 1 state) strictly for taxable income <= $100,000, Single/MFJ, no dependents, under age 65, standard deduction, and W-2/interest <= $1,500. | ~$43M–$79M est. annual revenue (private, Marlin Equity Partners-backed) |
+| **[FreeTaxUSA](https://freetaxusa.com)** | Low-cost online tax preparation service supporting all major IRS schedules with free federal e-filing and flat-fee state returns. | $0 Federal + $15.99 per State return (optional Deluxe support ~$7.99). | Free forever for all Federal Form 1040 returns and schedules (including Schedule C, D, E, itemized deductions); state returns cost $15.99 each. | ~$35M–$100M est. annual revenue (private, TaxHawk, Inc.) |
+| **[Column Tax](https://columntax.com)** | Embedded tax filing API and white-label module enabling personal finance and payroll apps to offer in-app tax returns. | B2B2C per-filing API fee charged to fintech partners; $0 to end-users via partner apps. | Free forever for end-users within partner fintech apps (supports W-2, 1099, and standard returns); B2B API access requires a partner agreement. | $26.8M total VC funding raised (private; valuation undisclosed) |
 
 
 
