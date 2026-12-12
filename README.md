@@ -57,42 +57,42 @@ The global tax preparation software market is valued at approximately **$10.1 bi
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[USTaxes](https://github.com/ustaxes/ustaxes)** [![GitHub stars](https://img.shields.io/github/stars/ustaxes/ustaxes?style=social&color=white)](https://github.com/ustaxes/ustaxes/stargazers)  
+- **[USTaxes](https://github.com/ustaxes/ustaxes)** [![GitHub_Stars](https://img.shields.io/github/stars/ustaxes/ustaxes?style=social&color=white)](https://github.com/ustaxes/ustaxes/stargazers)  
   Free, open-source web and desktop tax application that prepares Federal Form 1040, W-2s, 1099s, and schedules locally without sharing personal data.
 
-- **[itr-wala](https://github.com/karanb192/itr-wala)** [![GitHub stars](https://img.shields.io/github/stars/karanb192/itr-wala?style=social&color=white)](https://github.com/karanb192/itr-wala/stargazers)  
+- **[itr-wala](https://github.com/karanb192/itr-wala)** [![GitHub_Stars](https://img.shields.io/github/stars/karanb192/itr-wala?style=social&color=white)](https://github.com/karanb192/itr-wala/stargazers)  
   Open-source Indian Income Tax Return (ITR) preparation and tax calculation tool for local, privacy-preserving filing workflows.
 
-- **[file-itr](https://github.com/shivprime94/file-itr)** [![GitHub stars](https://img.shields.io/github/stars/shivprime94/file-itr?style=social&color=white)](https://github.com/shivprime94/file-itr/stargazers)  
+- **[file-itr](https://github.com/shivprime94/file-itr)** [![GitHub_Stars](https://img.shields.io/github/stars/shivprime94/file-itr?style=social&color=white)](https://github.com/shivprime94/file-itr/stargazers)  
   Open-source utility for simplifying and automating Indian ITR preparation and tax computation.
 
-- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
+- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   Open-source Python microsimulation model for analyzing US federal individual income and payroll tax liabilities.
 
-- **[OpenFisca Core](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca Core](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   Versatile open-source rules engine allowing developers and governments to model national tax and benefit legislation as testable Python code.
 
-- **[PolicyEngine US](https://github.com/PolicyEngine/policyengine-us)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers)  
+- **[PolicyEngine US](https://github.com/PolicyEngine/policyengine-us)** [![GitHub_Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers)  
   Open-source microsimulation engine and web app calculating US federal, state, and international income taxes and benefit eligibility.
 
-- **[Filed Open Tax Engine](https://github.com/filedcom/opentax)** [![GitHub stars](https://img.shields.io/github/stars/filedcom/opentax?style=social&color=white)](https://github.com/filedcom/opentax/stargazers)  
+- **[Filed Open Tax Engine](https://github.com/filedcom/opentax)** [![GitHub_Stars](https://img.shields.io/github/stars/filedcom/opentax?style=social&color=white)](https://github.com/filedcom/opentax/stargazers)  
   Single-binary, open-source US federal tax calculation engine built for developers and AI agents using official IRS publications.
 
-- **[OpenTax (India)](https://github.com/nootus/opentax)** [![GitHub stars](https://img.shields.io/github/stars/nootus/opentax?style=social&color=white)](https://github.com/nootus/opentax/stargazers)  
+- **[OpenTax (India)](https://github.com/nootus/opentax)** [![GitHub_Stars](https://img.shields.io/github/stars/nootus/opentax?style=social&color=white)](https://github.com/nootus/opentax/stargazers)  
   Apache-licensed open-source framework and REST API for Indian income tax computation, rule validation, and ITR JSON generation.
 
-- **[PolicyEngine TAXSIM](https://github.com/PolicyEngine/policyengine-taxsim)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-taxsim?style=social&color=white)](https://github.com/PolicyEngine/policyengine-taxsim/stargazers)  
+- **[PolicyEngine TAXSIM](https://github.com/PolicyEngine/policyengine-taxsim)** [![GitHub_Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-taxsim?style=social&color=white)](https://github.com/PolicyEngine/policyengine-taxsim/stargazers)  
   MIT-licensed emulator reproducing NBER TAXSIM-35 federal and state tax calculations with vectorized batch processing.
 
-- **[Tax-Brain (PSLmodels)](https://github.com/PSLmodels/Tax-Brain)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Brain?style=social&color=white)](https://github.com/PSLmodels/Tax-Brain/stargazers)  
+- **[Tax-Brain (PSLmodels)](https://github.com/PSLmodels/Tax-Brain)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Brain?style=social&color=white)](https://github.com/PSLmodels/Tax-Brain/stargazers)  
   Web application and API wrapper around PSLmodels Tax-Calculator for running interactive US tax policy simulations.
 
-- **[Tax-Simulator (Budget Lab)](https://github.com/Budget-Lab-Yale/Tax-Simulator)** [![GitHub stars](https://img.shields.io/github/stars/Budget-Lab-Yale/Tax-Simulator?style=social&color=white)](https://github.com/Budget-Lab-Yale/Tax-Simulator/stargazers)  
+- **[Tax-Simulator (Budget Lab)](https://github.com/Budget-Lab-Yale/Tax-Simulator)** [![GitHub_Stars](https://img.shields.io/github/stars/Budget-Lab-Yale/Tax-Simulator?style=social&color=white)](https://github.com/Budget-Lab-Yale/Tax-Simulator/stargazers)  
   Open-source US federal tax microsimulation model built to evaluate individual income tax liabilities and policy changes.
 
-- **[india-tax-guru](https://github.com/anivar/india-tax-guru)** [![GitHub stars](https://img.shields.io/github/stars/anivar/india-tax-guru?style=social&color=white)](https://github.com/anivar/india-tax-guru/stargazers)  
+- **[india-tax-guru](https://github.com/anivar/india-tax-guru)** [![GitHub_Stars](https://img.shields.io/github/stars/anivar/india-tax-guru?style=social&color=white)](https://github.com/anivar/india-tax-guru/stargazers)  
   Open-source Indian tax calculation and guidance repository.
 
 
